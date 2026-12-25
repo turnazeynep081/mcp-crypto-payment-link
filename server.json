@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.turnazeynep081/mcp-crypto-payment-link",
+  "title": "Crypto Payment Link Builder",
+  "description": "Generate crypto payment links and URIs for supported wallets and networks.",
+  "version": "1.0.0",
+  "websiteUrl": "https://heleket-invoice-archive.net/?mode=admin",
+  "repository": {
+    "url": "https://github.com/turnazeynep081/mcp-crypto-payment-link",
+    "source": "github",
+    "id": "1511236793"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mcp-crypto-payment-link",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "npx"
+    }
+  ]
+}
